@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: none;
+background: #360033;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #0b8793, #360033);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #0b8793, #360033); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    display: flex;
+    flex-direction: column;
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    justify-content: center;
+    align-items: center;
+    font-family: "Overpass", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.card {
+
+
+    width: 70vw;
+    /* width:800px; */
+    height: auto;
+    border: 1px solid rgb(45, 44, 44);
+    border-radius: 10px;
+    text-align: left;
+    background-color: rgb(26, 26, 26);
+}
+
+.card img {
+    width: 100%;
+    /* height: 200px; */
+    height: auto;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+}
+
+.card h3,
+p {
+    padding: 0px 20px;
+    color: rgb(153, 151, 151);
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+.card .sub-title {
+    color: white;
+}
+
+.card h3 {
+    margin-bottom: 0;
+    color: white;
+}
+
+.card .category {
+    margin: 0;
+    color: white;
+}
+
+
+
+.card .tech {
+    font-size: 13px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0px 20px;
+
+    margin-bottom: 20px;
+
+}
+
+.tech p {
+    padding: 5px 10px;
+    margin: 0;
+    margin-right: 10px;
+    margin-top: 10px;
+    border: 1px solid white;
+    background-color: rgba(16, 17, 71, 0.9);
+    border-radius: 20px;
+    border: none;
+    color: white;
+}
+
+
+
+.card .card-btns {
+    padding: 0px 20px 20px 20px;
+    display: flex;
+    /* justify-content:center; */
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+.card-btns .go-back {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.card-btns .more-links>a {
+    cursor: pointer;
+    font-size: 15px;
+    margin-right: 15px;
+    background-color: #3b3b3b;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+}
+
+
+/* .card-btns>a {
+    cursor: pointer;
+    font-size: 15px;
+    margin-right: 15px;
+    background-color: #3b3b3b;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+} */
+
+.card-btns .more-links>a:hover {
+    background-color: #636363;
+}
+
+
+.go-back:hover {
+    color: white;
+    background-color: black;
+}
+
+@media (max-width:500px) {
+
+    .card-btns .more-links>a {
+        font-size: 14px;
+        padding: 5px;
+
+    }
+
+    .card-btns .go-back {
+        font-size: 14px;
+        padding: 5px;
+    }
+
+}

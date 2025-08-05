@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marlar Portfolio</title>
+    <!-- <link rel="stylesheet" href="./public/main-page.css"> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../public/main-page.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="info-container" id="info-modal">
+            <div class="overlay hidden"></div>
+            <div class="modal">
+
+                <button class="close-btn" id="info-close-btn">X</button>
+                <div class="bio">
+                    <h2>📄 About Me <button class="resume-download" id="resume-download">Download Resume</button></h2>
+                    <div class="name-img">
+                        <video autoplay muted loop class="bio-img">
+                            <source src="../assets/body-move.mp4" type="video/mp4" />
+                        </video>
+                        <!-- <img src="../assets/body-move.gif" class="bio-img" alt="body-move"> -->
+                        <p class="name"><span id="hello">Hello I'm</span><br><span class="typing"
+                                id="intro-name">Marlar</span>
+                        </p>
+
+
+                    </div>
+                    <ul class="about-me-list">
+                        <li class="paragraph-color">
+                            A passionate Software Engineering graduate with a strong focus on front-end development.
+                            Experienced in creating responsive, user-centered web applications with attention to design
+                            and usability.
+                        </li>
+                    </ul>
+
+
+                </div>
+                <div class="education">
+                    <h2>🎓 Education</h2>
+                    <ul>
+                        <li>
+                            <strong>BSc Computer Science</strong><br />
+                            <span class="paragraph-color">University of London , in partnership with SIM Singapore (2023
+                                – 2025)</span>
+                            <br />
+                        </li>
+                        <br>
+                        <li>
+                            <strong>Diploma in Information Technology</strong><br />
+                            <span class="paragraph-color">Singapore Institute of Management (2020 – 2021)</span>
+
+                        </li>
+                    </ul>
+                </div>
+                <div class="experience">
+                    <h2>💼 Experience</h2>
+                    <ul>
+                        <li>
+                            <strong>Full Stack Developer Intern</strong><br />
+                            <span class="paragraph-color">Business Web Solutions (Apr 2025 - May 2025)</span>
+                            <br />
+                        </li>
+                        <br>
+                        <li>
+                            <strong>Frontend Web Developer (Self - employed)</strong><br />
+                            <span class="paragraph-color">Frontend Mentor (Apr 2025 - Present) </span>
+                            <br />
+                        </li>
+                    </ul>
+                </div>
+                <div class="skills">
+                    <h2>🛠️ Skills</h2>
+                    <ul class="about-me-list">
+                        <li class="paragraph-color">I have experience using different tools for building websites,
+                            including both front-end and back-end parts.</li>
+                    </ul>
+                    <ul>
+                        <li><strong>Programming Languages</strong><br>
+                            <span class="paragraph-color">JavaScript , Python , HTML , CSS</span>
+
+                        </li>
+                        <br>
+                        <li><strong>Frontend Development</strong><br>
+                            <span class="paragraph-color">Bootstrap</span>
+
+                        </li>
+                        <br>
+                        <li><strong>Backend Development</strong><br>
+                            <span class="paragraph-color">Node.js , Express.js</span>
+
+                        </li>
+                        <br>
+                        <li><strong>Database System</strong><br>
+                            <span class="paragraph-color">MySQL , SQLite3</span>
+
+                        </li>
+                        <br>
+                        <li><strong>Machine Learning</strong><br>
+                            <span class="paragraph-color">Python , Pandas , Numpy , Scikit-Learn , Matplotlib</span>
+
+                        </li>
+                        <br>
+                        <li><strong>Tools & Technologies</strong><br>
+                            <span class="paragraph-color">Git , Github , Agile</span>
+                        </li>
+                        <br>
+                        <li><strong>Design</strong><br>
+                            <span class="paragraph-color">Figma , Wireframing , Prototyping</span>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="drum-container" id="drum-modal">
+            <div class="modal drum">
+                <button class="close-btn" id="d-close-btn">X</button>
+
+                <!-- Drum -->
+                <div class="keys">
+                    <div data-key="65" class="key">
+                        <kbd>A</kbd>
+                        <span class="sound">clap</span>
+                    </div>
+                    <div data-key="83" class="key">
+                        <kbd>S</kbd>
+                        <span class="sound">hihat</span>
+                    </div>
+                    <div data-key="68" class="key">
+                        <kbd>D</kbd>
+                        <span class="sound">kick</span>
+                    </div>
+                    <div data-key="70" class="key">
+                        <kbd>F</kbd>
+                        <span class="sound">openhat</span>
+                    </div>
+                    <div data-key="71" class="key">
+                        <kbd>G</kbd>
+                        <span class="sound">boom</span>
+                    </div>
+                    <div data-key="72" class="key">
+                        <kbd>H</kbd>
+                        <span class="sound">ride</span>
+                    </div>
+                    <div data-key="74" class="key">
+                        <kbd>J</kbd>
+                        <span class="sound">snare</span>
+                    </div>
+                    <div data-key="75" class="key">
+                        <kbd>K</kbd>
+                        <span class="sound">tom</span>
+                    </div>
+                    <div data-key="76" class="key">
+                        <kbd>L</kbd>
+                        <span class="sound">tink</span>
+                    </div>
+                </div>
+
+                <audio data-key="65" src="../assets/sounds/clap.wav"></audio>
+                <audio data-key="83" src="../assets/sounds/hihat.wav"></audio>
+                <audio data-key="68" src="../assets/sounds/kick.mp3"></audio>
+                <audio data-key="70" src="../assets/sounds/openhat.wav"></audio>
+                <audio data-key="71" src="../assets/sounds/boom.wav"></audio>
+                <audio data-key="72" src="../assets/sounds/ride.wav"></audio>
+                <audio data-key="74" src="../assets/sounds/snare.wav"></audio>
+                <audio data-key="75" src="../assets/sounds/tom.wav"></audio>
+                <audio data-key="76" src="../assets/sounds/tink.mp3"></audio>
+                <!--End of Drum  -->
+
+            </div>
+        </div>
+
+        <div class="menu-container" id="menu-modal">
+            <div class="modal menu">
+
+
+                <div class="info-content">
+                    <table>
+                        <tr>
+                            <td>Name:</td>
+                            <td>Marlar Thein Zaw</td>
+                        </tr>
+                        <tr>
+                            <td>Email:</td>
+                            <td>marlartz0025@gmail.com</td>
+                        </tr>
+                        <tr>
+                            <td>Phone Number:</td>
+                            <td>+6581476904 (WhatsApp), <br>+66625209335
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Skills</td>
+                            <td>Python, JavaScript, HTML, CSS, Bootstrap, Express.js, Node.js, MySQL, Git</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="profile-content">
+                    <div class="profile-img">
+                        <img src="../assets/profile-for-menu.jpg" class="menu-img" alt="">
+                        <!--  -->
+                    </div>
+                    <div class="profile-text">
+                        <p>Marlar</p>
+                        <p>Web Developer</p>
+
+                    </div>
+                    <div class="poweroff-btn" id="poweroff-btn">
+                        <img src="../assets/power-off.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="content">
+            <section class="left-side">
+                <button id="info-btn">
+                    <img src="../assets/new-icon/Notes.png" class="icon" alt="info-png">
+                    <p>Resume</p>
+                </button>
+                <button class="project-btn">
+                    <img src="../assets/new-icon/Files.png" class="icon" alt="folder-png">
+                    <p>Projects</p>
+                </button>
+                <button>
+                    <img src="../assets/new-icon/Github.png" class="icon github" alt="github-png">
+                    <p>Github</p>
+                </button>
+                <button>
+                    <img src="../assets/new-icon/LinkedIn.png" class="icon linkedin" alt="linkedin-png">
+                    <p>Linkedin</p>
+                </button>
+
+
+                <!-- <button>
+                    <img src="../assets/github.png" class="icon" alt="github-png">
+                    <p>Github</p>
+                </button> -->
+                <button id="drum-btn">
+                    <img src="../assets/new-icon/Drum.png" class="icon" alt="github-png">
+                    <p>Drum</p>
+                </button>
+
+
+            </section>
+            <!-- <section class="right-side">
+                <div class="clock">
+                    <div class="clock-face">
+                        <div class="hand hour-hand"></div>
+                        <div class="hand min-hand"></div>
+                        <div class="hand second-hand"></div>
+                    </div>
+                </div>
+
+            </section> -->
+        </div>
+        <footer>
+            <div class="first col">
+                <div>
+                    <img src="../assets/new-icon/sunny.png" class="icon cloud" alt="cloudy-png">
+
+                </div>
+                <div class="weather-text">
+                    <p>27 &deg; C</p>
+                    <p>Sunny</p>
+                </div>
+            </div>
+            <div class="second col">
+                <div>
+                    <button id="menu-btn">
+                        <img src="../assets/new-icon/Menu.png" class="icon menu" alt="Menu-png">
+                    </button>
+                </div>
+                <div>
+                    <button class="project-btn">
+                        <img src="../assets/new-icon/Files.png" class="icon folder" alt="Projects-png">
+                    </button>
+                </div>
+                <div>
+                    <button>
+                        <img src="../assets/new-icon/LinkedIn.png" class="icon linkedin" alt="linkedin-png">
+
+                    </button>
+                </div>
+                <div>
+                    <button>
+                        <img src="../assets/new-icon/Github.png" class="icon github" alt="Github-png">
+                    </button>
+                </div>
+
+
+            </div>
+            <div class="third col">
+                <p id="time"></p>
+                <p id="date"></p>
+            </div>
+        </footer>
+
+    </div>
+    <script src="../routes/main-page.js"></script>
+</body>
+
+</html>

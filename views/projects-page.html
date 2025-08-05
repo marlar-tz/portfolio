@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marlar Portfolio</title>
+    <link rel="stylesheet" href="../public/main-page.css">
+    <link rel="stylesheet" href="../public/projects-page.css">
+
+</head>
+
+<body>
+    <div class="header">
+        <div class="folder-name">
+            <img src="../assets/new-icon/Files.png" alt="">
+            <p>Projects</p>
+            <button class="close-btn header" id="close-btn">X</button>
+        </div>
+        <div>
+            <button class="close-btn right" id="close-btn">X</button>
+        </div>
+    </div>
+    <div class="sub-header">
+        <!-- <button class="new-btn">New <img src="../assets/add.png" alt=""></button>
+        <button><img src="../assets/scissors.png" class="scissor" alt=""></button>
+        <button><img src="../assets/duplicate.png" alt=""></button>
+        <button><img src="../assets/paste.png" alt=""></button>
+        <button><img src="../assets/edit.png" alt=""></button>
+        <button><img src="../assets/share.png" alt=""></button>
+        <button><img src="../assets/trash.png" alt=""></button> -->
+    </div>
+
+    <div class="container">
+        <div class="nav">
+            <!-- <button class="dropbtn active" id="dropbtn"><span id="arrow" class="arrow"><img src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Projects</button>
+            <div id="myDropdown" class="dropdown-container">
+                <button class="dropdown-content" id="web-app-btn"><span class="arrow"><img src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Web Application</button>
+                <button class="dropdown-content" id="frontend-btn"><span class="arrow"><img src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Frontend Development</button>
+                <button class="dropdown-content" id="ml-btn"><span class="arrow"><img src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Machine Learning</button>
+                <button class="dropdown-content" id="database-btn"><span class="arrow"><img src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Database Management</button>
+            </div> -->
+
+            <button class="dropbtn active" id="dropbtn"><span id="arrow" class="arrow"><img
+                        src="../assets/new-icon/dropdown.png" alt="arrow"></span> Projects</button>
+            <div id="myDropdown" class="dropdown-container show">
+                <button class="dropdown-content" id="web-app-btn"><span class="arrow"><img
+                            src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Web Application</button>
+                <button class="dropdown-content" id="frontend-btn"><span class="arrow"><img
+                            src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Frontend Development</button>
+                <button class="dropdown-content" id="ml-btn"><span class="arrow"><img
+                            src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Machine Learning</button>
+                <button class="dropdown-content" id="database-btn"><span class="arrow"><img
+                            src="../assets/new-icon/side-arrow.png" alt="arrow"></span> Database Management</button>
+            </div>
+        </div>
+
+        <div class="project-contents">
+            <!-- Fake News Detection -->
+            <div class="card machine-learning" id="">
+                <img src="../assets/projects/fake news detection.png" alt="">
+                <h3>Fake News Detection</h3>
+                <p class="category">( Machine Learning )</p>
+                <p>A web application that predicts whether a news article is fake or real. It highlights the most
+                    influential words and key features contributing to the prediction.</p>
+                <!-- <p> This web application helps users
+                    verify the authenticity of online news articles. By analyzing the text content, it predicts whether
+                    a given article is fake or real using a trained machine learning model. The app also highlights the
+                    most influential keywords that led to its prediction, providing users with insight into how the
+                    decision was made.</p> -->
+
+
+                <div class="tech">
+                    <p>Python</p>
+                    <p>Scikit-learn</p>
+                    <p>Pandas</p>
+                    <p>Flask</p>
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>AJAX</p>
+
+                </div>
+
+                <div class="card-btns">
+                    <a href="../projects/fake-news.html">Read more</a>
+                    <!-- <a href="https://github.com/marlar-tz/Fake-News-Detection-Model">Github</a> -->
+
+                </div>
+            </div>
+            <!-- End of Fake News Detection -->
+
+            <!-- SkillBuild -->
+            <div class="card web-app">
+                <img src="../assets/projects/SkillBuild.png" alt="">
+
+                <h3>SkillBuild</h3>
+                <p class="category">( Web Application )</p>
+
+                <p>A web application that connects freelance instructors with students. Instructors can create profiles,
+                    and
+                    students can easily find those who match their learning needs.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> A web platform that bridges
+                    freelance instructors and students seeking personalized learning. Instructors can create detailed
+                    profiles showcasing their skills, experience, and availability, while students can browse profiles
+                    and connect based on learning needs and goals.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The challenge was to create a smooth,
+                    two-way system that lets users easily register, browse, and communicate, while keeping the
+                    experience intuitive and responsive for both instructors and students.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> I used Vue.js for dynamic components and
+                    EJS to render user data on the server side. Bootstrap provided a mobile-first responsive layout, and
+                    SQLite3 was chosen to keep the database lightweight and simple for fast local testing and
+                    performance.</p> -->
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>Vue.js</p>
+                    <p>EJS</p>
+                    <p>Bootstrap</p>
+                    <p>SQLite3</p>
+
+                </div>
+                <div class="card-btns">
+                    <!-- <a href="https://github.com/marlar-tz/SkillBuild">Github</a> -->
+                    <a href="../projects/skillbuild.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of SkillBuild -->
+
+            <!-- Exchange Rate Calculator -->
+            <div class="card web-app">
+                <img src="../assets/projects/ExchangeRate.png" alt="">
+
+                <h3>Exchange Rate Calculator</h3>
+                <p class="category">( Web Application )</p>
+
+                <p>A web application that allows users to convert amounts between different currencies using real-time
+                    exchange rates.Users can select currencies, enter an amount, and see the result instantly. </p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> This app allows users to convert
+                    currencies in real time using the latest exchange rates. Users select a base and target currency,
+                    input an amount, and instantly see the result , all without reloading the page.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The main challenge was handling API data
+                    efficiently and making sure the UI remained responsive and accurate across devices, while avoiding
+                    page reloads or delays.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> I fetched data from a reliable exchange
+                    rate API using JavaScript, parsed the response quickly, and dynamically updated the DOM to reflect
+                    the results. The design was optimized for both desktop and mobile use.</p>
+ -->
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/Javascript-Practice-Projects/tree/main/Exchange%20Rate%20Calculator">Github</a>
+                    <a href="https://exchange-rate-calculator-0740ae.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/exchange-rate.html">Read more</a>
+
+
+                </div>
+            </div>
+            <!-- End of Exchange Rate Calculator -->
+
+            <!-- Expense Tracker -->
+            <div class="card web-app">
+                <img src="../assets/projects/ExpenseTracker.png" alt="">
+
+                <h3>Expense Tracker</h3>
+                <p class="category">( Web Application )</p>
+
+                <p>A web application that lets users add income , expenses , and view their current balance. The balance
+                    updates automatically based on the amounts entered.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> Expense Tracker is a financial tool
+                    that helps users keep track of their income and expenses. It displays a real-time balance and
+                    history of transactions so users can see where their money goes.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The key challenge was building a dynamic
+                    calculation system that instantly updates totals as users add or delete entries, and keeps
+                    everything visually clear and intuitive.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> Using JavaScript, I implemented real-time
+                    calculations and updates within the DOM. The interface is built with simplicity in mind, ensuring
+                    ease of use across all screen sizes.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/Javascript-Practice-Projects/tree/main/Expense%20Tracker">Github</a>
+                    <a href="https://expense-tracker-406c36.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/expense-tracker.html">Read more</a>
+                </div>
+            </div>
+            <!-- End of Expense Tracker -->
+
+            <!-- Guess the number game-->
+            <div class="card web-app">
+                <img src="../assets/projects/Guess My Number.png" alt="">
+
+                <h3>Guess The Number</h3>
+                <p class="category">( Web Application )</p>
+
+                <p>An interactive web game where player guess a random number between 1 and 20, with each wrong guess
+                    reducing the score. The goal is to guess the correct number with the highest score possible.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> An interactive game where users
+                    guess a randomly generated number between 1 and 20. Players receive feedback after each guess and
+                    aim to guess the number with as few attempts as possible.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The goal was to make the game responsive
+                    and engaging, while ensuring the logic behind the scoring system and feedback worked consistently.
+                </p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> I used JavaScript to handle game logic,
+                    validate inputs, update the UI, and provide visual feedback. CSS transitions and animations added
+                    excitement, making it more fun for users.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/Javascript-Practice-Projects/tree/main/Guess%20The%20Number">Github</a>
+                    <a href="https://guess-my-number-83737b.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/guess-the-number.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Guess the number game -->
+
+            <!-- Meal Finder -->
+            <div class="card web-app">
+                <img src="../assets/projects/MealFinder.png" alt="">
+
+                <h3>Meal Finder</h3>
+                <p class="category">( Web Application )</p>
+
+                <p>A web app that allows users to search for meals by entering keywords. It displays matching meal
+                    options as images, and when a meal is selected, it shows detailed information including the name,
+                    origin, recipe instructions, and ingredients.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> Meal Finder is a recipe discovery
+                    app where users can search for meals based on ingredients or keywords. Each result includes the meal
+                    name, image, and detailed recipe.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The difficult part was integrating the
+                    meal database API and handling empty or ambiguous search queries.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> I implemented a clean and dynamic interface
+                    that uses JavaScript to fetch meals from an open API and display them with all relevant information.
+                    Results are filtered and organized to make browsing easy and intuitive.</p> -->
+
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/Javascript-Practice-Projects/tree/main/Meal%20Finder">Github</a>
+                    <a href="https://meal-finder-0ca76a.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/meal-finder.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Meal Finder -->
+
+            <!-- Hangman Game -->
+            <div class="card web-app">
+                <img src="../assets/projects/HangmanGame.png" alt="">
+
+                <h3>Hangman Game</h3>
+                <p class="category">( Web Application )</p>
+
+                <p>A word-guessing game where the player tries to guess a hidden word one letter at a time. For each
+                    incorrect guess, a part of a stick-figure is drawn. The player wins by guessing the word before the
+                    full figure.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> Hangman is a classic word-guessing
+                    game recreated using JavaScript. Users try to guess a hidden word one letter at a time, with each
+                    wrong guess bringing them closer to "losing".</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Creating an engaging game that accurately
+                    tracks guesses, updates the UI in real time, and avoids repeating letters was a complex logic
+                    challenge.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> I used JavaScript arrays and string
+                    manipulation to manage game state. The interface shows correct guesses, remaining lives, and alerts
+                    for repeated letters, all updated dynamically as the game progresses.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/Javascript-Practice-Projects/tree/main/Hangman%20Game">Github</a>
+                    <a href="https://marlar-tz.github.io/Hangman-Game/">Live Demo</a> -->
+                    <a href="../projects/hangman-game.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Hangman Game -->
+
+            <!-- Mapty -->
+            <div class="card web-app">
+                <img src="../assets/projects/Mapty.png" alt="">
+
+                <h3>Mapty</h3>
+                <p class="category">( Web Application )</p>
+
+                <p>A web application that allows users to track their workouts on an interactive map. Users can log new
+                    workout data, see markers for each workout on the map, pan the map to any workout location, and
+                    delete all saved workout entries.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> Mapty is a map-based workout
+                    tracker that allows users to log running or cycling workouts. Each entry is placed on a map and
+                    includes distance, duration, and pace or speed.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Combining geolocation, form input, and map
+                    rendering into a seamless interface was challenging. It had to feel natural and work without
+                    reloading the page.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> Using the Leaflet.js library, I created an
+                    interactive map that responds to user location. JavaScript was used to handle input forms and render
+                    workout markers dynamically on the map.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+
+                </div>
+                <div class="card-btns">
+                    <!-- <a href="https://github.com/marlar-tz/Javascript-Practice-Projects/tree/main/Mapty">Github</a> -->
+                    <a href="../projects/mapty.html">Read more</a>
+
+
+                </div>
+            </div>
+            <!-- End of Mapty -->
+
+            <!-- Electrical Provision RDBMS -->
+            <div class="card database" id="">
+                <img src="../assets/projects/electricla provision.png" alt="">
+
+                <h3>Data Analysis on Electrical Provision</h3>
+                <p class="category">( Database Management )</p>
+                <p>A website that helps analyze and model data about electrical provision. Users can explore insights
+                    through a web interface. It primarily focuses on database management using MySQL.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> This project is a database-driven
+                    web application that analyzes data related to electricity provision in various regions. It allows
+                    users to interact with the data through queries and visualize results via an easy-to-use interface.
+                </p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Organizing and presenting large datasets
+                    in a meaningful and interactive way was the core challenge. The raw data needed to be cleaned,
+                    structured in a relational database, and made accessible through a web-based interface.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> A MySQL database was used to store and
+                    manage the electricity provision data. Node.js and Express.js served as the backend to handle
+                    requests, while the frontend, built with HTML and CSS, lets users interact with the system. Custom
+                    SQL queries were created to support analysis and data modeling directly through the interface.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>MySQL</p>
+                    <p>Express.js</p>
+                    <p>Node.js</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a href="https://github.com/marlar-tz/Data_analysis_on_Electrical_Provision_RDBMS">Github</a> -->
+                    <a href="../projects/electrical.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Electrical Provision RDBMS -->
+
+            <!-- Movie Seat Booking -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/Movie Seat Booking.png" alt="">
+
+                <h3>Movie Seat Booking Page</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>This is a simple yet interactive
+                    web page that allows users to select and book movie theater seats. The application provides
+                    real-time feedback on seat selection and calculates the total cost based on the number of selected
+                    seats and ticket price.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> This is a simple yet interactive
+                    web page that allows users to select and book movie theater seats. The application provides
+                    real-time feedback on seat selection and calculates the total cost based on the number of selected
+                    seats and ticket price.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The challenge was to create a responsive
+                    UI that dynamically updates selected seats and total prices, while also ensuring that the user
+                    experience is smooth across devices.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> Using HTML, CSS, and JavaScript, the page
+                    tracks user seat selections, disables booked seats, and displays the cost instantly. The layout
+                    adapts to different screen sizes, making the booking system fully mobile-friendly.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Javascript</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/Javascript-Practice-Projects/tree/main/Movie%20Seat%20Booking">Github</a>
+                    <a href="https://movie-seat-booking-4bb1b1.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/movie-seat.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Movie Seat Booking -->
+
+            <!-- Basic CRM Function -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/Basic CRM.png" alt="">
+
+                <h3>Basic CRM (Customer Relationship Management) Functions</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>This web application replicates
+                    essential CRM features such as adding and editing customer records. It provides an easy interface
+                    for users to manage customer data directly in the browser.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> This web application replicates
+                    essential CRM features such as adding and editing customer records. It provides an easy interface
+                    for users to manage customer data directly in the browser.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Creating a structured interface for users
+                    to interact with tabular customer data, dynamic DOM manipulation, and persistent state management in
+                    the browser session.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> HTML, CSS, and JavaScript were used to
+                    design and develop the interface. JavaScript handles real-time updates to customer records and
+                    provides functions for managing data. The project emphasizes core concepts behind CRM systems in a
+                    lightweight and educational format.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Javascript</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/Javascript-Practice-Projects/tree/main/Basic%20CRM%20Function">Github</a>
+                    <a href="https://basic-crm-function-3c74e4.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/crm.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of CRM Function -->
+
+            <!-- The Blog -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/The Blog.png" alt="">
+
+                <h3>The Blog</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>The Blog is a static blog-style web
+                    layout designed to mimic a personal or tech-focused blogging site. It showcases how content can be
+                    displayed in a clean, organized, and visually appealing format.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> The Blog is a static blog-style web
+                    layout designed to mimic a personal or tech-focused blogging site. It showcases how content can be
+                    displayed in a clean, organized, and visually appealing format.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The main challenge was to build a visually
+                    structured blog layout that works well on both desktop and mobile while following modern web design
+                    practices.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> Using only HTML and CSS, the design
+                    features a grid-based layout with readable typography, proper spacing, and a responsive structure.
+                    It's optimized for smaller screens and can serve as a starting point for future blog projects or
+                    content management systems.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/Web_Blog_Frontend-main">Github</a>
+                    <a href="https://merry-youtiao-e3879c.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/the-blog.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of The Blog -->
+
+            <!-- Jumping cube -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/jumping-cube.png" alt="">
+
+                <h3>Jumping Cube</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>Jumping Cube is a visually engaging
+                    CSS-based animation project that features a cube jumping endlessly in a loop. It's a creative
+                    demonstration of how CSS can be used for smooth and playful animations.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> Jumping Cube is a visually engaging
+                    CSS-based animation project that features a cube jumping endlessly in a loop. It's a creative
+                    demonstration of how CSS can be used for smooth and playful animations.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Creating smooth, appealing animations
+                    purely with CSS (without JavaScript) required understanding keyframes, transformations, and timing
+                    functions.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> The project utilizes CSS @keyframes along
+                    with 3D transform properties to create a jumping effect. The cube animation loops continuously and
+                    is visually centered for symmetry. It demonstrates the power of CSS in creating lightweight motion
+                    effects.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/jumping-cube-main">Github</a>
+                    <a href="https://clinquant-speculoos-834a57.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/jumping-cube.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Jumping Cube -->
+
+            <!-- Interactive rating component -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/interactive-rating.jpg" alt="">
+
+                <h3>Interactive Rating Component</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>This frontend component allows
+                    users to submit a rating between 1 to 5 stars. After submitting, users receive a thank-you message
+                    showing the selected rating. It’s commonly used in feedback forms and surveys.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> This frontend component allows
+                    users to submit a rating between 1 to 5 stars. After submitting, users receive a thank-you message
+                    showing the selected rating. It’s commonly used in feedback forms and surveys.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Designing a responsive and interactive
+                    component that feels intuitive across all devices without reloading the page was a key challenge.
+                </p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> The solution combines HTML for structure,
+                    CSS for styling, and JavaScript for interactivity. When users select a rating and submit it, the
+                    interface dynamically transitions to a confirmation screen. The layout is mobile-friendly and uses
+                    visual cues to enhance user experience.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/interactive-rating-component-main">Github</a>
+                    <a href="https://effervescent-alfajores-98af63.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/rating.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Interactive rating component -->
+
+            <!-- Result summary component -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/result-summary-component.png" alt="">
+
+                <h3>Result Summary Component</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>This UI component displays a user’s
+                    performance summary, such as quiz results or skill assessments. It presents scores in different
+                    categories and includes a visual average score at the top.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> This UI component displays a user’s
+                    performance summary, such as quiz results or skill assessments. It presents scores in different
+                    categories and includes a visual average score at the top.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Creating a clean and structured layout to
+                    display multiple pieces of data in a small space, while ensuring it remains readable and
+                    aesthetically pleasing, was the primary challenge.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> With HTML and CSS, the design groups scores
+                    by category and uses color and typography to emphasize each section. The entire component is
+                    responsive and adapts well to different screen sizes, making it ideal for dashboard interfaces or
+                    mobile apps.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/Result_Summary_Component-Frontend-main">Github</a>
+                    <a href="https://marlar-tz.github.io/Result_Summary_Component-Frontend/">Live Demo</a> -->
+                    <a href="../projects/result-summary.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Result summary component -->
+
+            <!-- FAQ Accordion -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/faq-accordion.png" alt="">
+
+                <h3>FAQ Accordion</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>A simple FAQ section built with an
+                    accordion layout that allows users to expand and collapse answers by clicking questions.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> A simple FAQ section built with an
+                    accordion layout that allows users to expand and collapse answers by clicking questions.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The key challenge was implementing the
+                    accordion logic with clean transitions and keeping the layout mobile-friendly.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> Using pure JavaScript, I added toggle logic
+                    to show/hide answers smoothly. CSS was used for transition effects and responsive layout.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/faq-accordion-main">Github</a>
+                    <a href="https://cheerful-marzipan-c41f98.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/faq-accordion.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of FAQ Accordion -->
+
+            <!-- Social Link Profile Page -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/Social Link Profile Page.png" alt="">
+
+                <h3>Social Link Profile Page</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>A minimalist profile card that
+                    shows a user’s image, name, and social media links, often used for portfolio or contact pages.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> A minimalist profile card that
+                    shows a user’s image, name, and social media links, often used for portfolio or contact pages.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Making the layout both aesthetic and
+                    adaptive to different screen sizes was the main issue, especially with scaling images and text.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> I used a simple grid layout with CSS
+                    Flexbox and made the design responsive using media queries. Icons and links are styled for clarity
+                    and mobile friendliness.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/Social_Link_Profile_Page_Frontend-main">Github</a>
+                    <a href="https://marlar-tz.github.io/Social_Link_Profile_Page_Frontend/">Live Demo</a> -->
+                    <a href="../projects/social-link.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Social Link Profile Page -->
+
+            <!-- 3-Columns Preview Page -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/3d-column-preview.png" alt="">
+
+                <h3>3 Columns Preview Page</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>A layout component featuring three
+                    distinct sections, each with an icon, title, description, and call-to-action button.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> A layout component featuring three
+                    distinct sections, each with an icon, title, description, and call-to-action button.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Maintaining consistent spacing, color
+                    contrast, and responsive behavior across three columns was tricky.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> Using Flexbox and consistent padding/margin
+                    values, I created a balanced and clean layout.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/3-column-preview-card-component-main">Github</a>
+                    <a href="https://lambent-praline-69b524.netlify.app/">Live Demo</a> -->
+                    <a href="../projects/3-columns.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of 3-Columnns Preview Page -->
+
+            <!-- Product Preview Card -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/Product Preview Card Component.png" alt="">
+
+                <h3>Product Preview Card Component</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>A compact card design for
+                    showcasing product details including image, name, description, and price with an “Add to Cart”
+                    button.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> A compact card design for
+                    showcasing product details including image, name, description, and price with an “Add to Cart”
+                    button.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> The challenge was fitting all key product
+                    details in a small space while keeping the design clean and readable.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> I used a grid-based layout to structure
+                    content efficiently and applied hover effects for a professional touch.</p> -->
+
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/product-preview-card-component-main">Github</a>
+                    <a href="https://marlar-tz.github.io/Product_preview_card_component/">Live Demo</a> -->
+                    <a href="../projects/product-preview.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Product Preview Card -->
+
+            <!-- Blog Preview Card -->
+            <div class="card frontend" id="">
+                <img src="../assets/projects/Blog Preview Page.png" alt="">
+
+                <h3>Blog Preview Card</h3>
+                <p class="category">( Frontend Development )</p>
+                <p>A blog preview layout that displays
+                    a thumbnail image, blog title, author name, and publish date, offering a quick overview of blog
+                    posts.</p>
+                <!-- <p><span class="sub-title"><strong>Project Overview:</strong></span> A blog preview layout that displays
+                    a thumbnail image, blog title, author name, and publish date, offering a quick overview of blog
+                    posts.</p>
+                <p><span class="sub-title"><strong>Challenge:</strong></span> Ensuring the design was both visually
+                    appealing and flexible enough to support different blog content lengths was the main issue.</p>
+                <p><span class="sub-title"><strong>Solution:</strong></span> I used Flexbox for layout and controlled
+                    text overflow with ellipses and proper spacing. Images scale nicely across screen sizes, keeping the
+                    card compact and clean.</p>
+ -->
+                <div class="tech">
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Mobile Friendly</p>
+                </div>
+                <div class="card-btns">
+                    <!-- <a
+                        href="https://github.com/marlar-tz/CSS-Practice-Projects/tree/main/Blog_Preview_Page_Frontend-main">Github</a>
+                    <a href="https://marlar-tz.github.io/Blog_Preview_Page_Frontend/">Live Demo</a> -->
+                    <a href="../projects/blog-preview.html">Read more</a>
+
+                </div>
+            </div>
+            <!-- End of Blog Preview Card -->
+        </div>
+    </div>
+    <div class="display-items"><span id="items">20</span>&nbsp;items</div>
+    <footer>
+        <div class="menu-container" id="menu-modal">
+            <div class="modal menu">
+                <div class="info-content">
+                    <table>
+                        <tr>
+                            <td>Name:</td>
+                            <td>Marlar Thein Zaw</td>
+                        </tr>
+                        <tr>
+                            <td>Email:</td>
+                            <td>marlartz0025@gmail.com</td>
+                        </tr>
+                        <tr>
+                            <td>Phone Number:</td>
+                            <td>+6581476904</td>
+                        </tr>
+                        <tr>
+                            <td>Skills</td>
+                            <td>Python, JavaScript, HTML, CSS, Bootstrap, Express.js, Node.js, MySQL, Git</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="profile-content">
+                    <div class="profile-img">
+                        <img src="../assets/profile-for-menu.jpg" class="menu-img" alt="">
+
+                    </div>
+                    <div class="profile-text">
+                        <p>Marlar</p>
+                        <p>Web Developer</p>
+
+                    </div>
+                    <div class="poweroff-btn">
+                        <img src="../assets/power-off.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="first col">
+            <div>
+                <img src="../assets/new-icon/sunny.png" class="icon cloud" alt="cloudy-png">
+            </div>
+            <div class="weather-text">
+                <p>27 &deg; C</p>
+                <p>Sunny</p>
+            </div>
+        </div>
+        <div class="second col">
+            <div>
+                <button id="menu-btn">
+                    <img src="../assets/new-icon/Menu.png" class="icon menu" alt="linkedin-png">
+                </button>
+            </div>
+            <div>
+                <button class="project-btn">
+                    <img src="../assets/new-icon/Files.png" class="icon folder" alt="linkedin-png">
+                </button>
+            </div>
+            <div>
+                <button>
+                    <img src="../assets/new-icon/LinkedIn.png" class="icon linkedin" alt="linkedin-png">
+
+                </button>
+            </div>
+            <div>
+                <button>
+                    <img src="../assets/new-icon/Github.png" class="icon github" alt="github-png">
+                </button>
+            </div>
+
+
+        </div>
+        <div class="third col">
+            <p id="time"></p>
+            <p id="date"></p>
+        </div>
+    </footer>
+
+    <script src="../routes/project-page.js" ></script>
+
+</body>
+
+</html>
